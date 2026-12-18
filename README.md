@@ -9,7 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href=https://www.linkedin.com/in/sriya-vardhini-katiki-6b1254296/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" />
+</a>">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-blue?style=for-the-badge&logo=linkedin"/>
   </a>
   <a href="mailto:YOUR_EMAIL">
@@ -264,7 +266,7 @@ Tirumala ProActive E.M High School
 I am a CSE (AI) graduate actively looking for Internship and Entry-Level opportunities. I am interested in working on challenging projects, learning new technologies and contributing to practical software and AI applications.
 
 <p align="center">
-  <a href="www.linkedin.com/in/sriya-vardhini-katiki-6b1254296">
+  <a href="https://www.linkedin.com/in/sriya-vardhini-katiki-6b1254296"/>
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
   <a href="mailto:sriyavardhinik@gmail.com">
