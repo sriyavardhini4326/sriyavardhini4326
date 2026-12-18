@@ -12,9 +12,7 @@
   <a href=https://www.linkedin.com/in/sriya-vardhini-katiki-6b1254296/>
   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" />
   </a>">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL">
+   <a href="mailto:YOUR_EMAIL">
     <img src="https://img.shields.io/badge/GMAIL-CONTACT-red?style=for-the-badge&logo=gmail"/>
   </a>
   <a href="YOUR_GITHUB_URL">
